@@ -1,0 +1,45 @@
+.text-orange {
+    color: #ff8c00;
+}
+
+.icon-box {
+    width: 36px;
+    height: 36px;
+    background: #ff8c00;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+}
+
+.custom-input {
+    background-color: #ebebeb !important;
+    border: none;
+    outline: none !important;
+    border-radius: 6px;
+    padding: 10px 14px;
+}
+
+.custom-input:focus {
+    box-shadow: none;
+    background-color: #f2f2f2;
+}
+
+.custom-file {
+    max-width: 220px;
+}
+
+.send-btn {
+    background: #ff8c00 !important;
+    color: #fff !important;
+    font-weight: 600;
+    padding: 10px 26px;
+    border-radius: 8px;
+    border: none;
+}
+
+.send-btn:hover {
+    background: #e67e00 !important;
+}

@@ -1,0 +1,26 @@
+.text-orange {
+    color: #ff8c00;
+}
+
+.service-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 30px 25px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    border-top: 4px solid #ff8c00;
+}
+
+.service-icon {
+    width: 56px;
+    height: 56px;
+    margin: 0 auto;
+    border-radius: 50%;
+    color: #ff8c00;
+    font-size: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+footer{
+    margin-top: 15rem !important;
+}

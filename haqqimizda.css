@@ -1,0 +1,11 @@
+main{
+    background:url('images/blueonapage.png') center/cover ;
+    margin: -20px 0!important;
+}
+footer{
+    margin-bottom: -20px;
+}
+main p{
+    width: 800px;
+    text-align: justify;
+}
